@@ -8,6 +8,7 @@
   "version": "v1.0.0",
   "developer": "Zrelie",
   "description": "Shows your YouTube live chat on screen while you play. iOS only.",
+  "tags": ["online", "interface"],
   "settings": {
     "youtube-api-key": {
       "type": "string",
