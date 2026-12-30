@@ -57,7 +57,7 @@ void YouTubeChat::fetchChatId(float) {
             auto chatId = json["items"][0]["liveStreamingDetails"]["activeLiveChatId"]
                               .asString().unwrapOr("");
             if (chatId.empty()) {
-                say("No active live chat found. Is the stream live?");
+                say("No active live chat found. Is the stream live? It Being Schedule also makes it NOT work");
                 scheduleRetry(15.f);
                 return;
             }
