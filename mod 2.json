@@ -1,0 +1,46 @@
+{
+  "geode": "6.2.0",
+  "gd": {
+    "ios": "2.2091"
+  },
+  "id": "zrelie.chat-overlay",
+  "name": "Stream Chat Overlay",
+  "version": "v1.0.0",
+  "developer": "Zrelie",
+  "description": "Shows your YouTube live chat on screen while you play. iOS only.",
+  "settings": {
+    "youtube-api-key": {
+      "type": "string",
+      "name": "YouTube API Key",
+      "description": "Your own free key from Google Cloud Console (YouTube Data API v3).",
+      "default": ""
+    },
+    "youtube-video-id": {
+      "type": "string",
+      "name": "Live Stream Video ID",
+      "description": "The part after /live/ or v= in your stream link. Change it for every new stream.",
+      "default": ""
+    },
+    "max-lines": {
+      "type": "int",
+      "name": "Max Lines",
+      "default": 6,
+      "min": 1,
+      "max": 15
+    },
+    "opacity": {
+      "type": "int",
+      "name": "Opacity",
+      "default": 200,
+      "min": 20,
+      "max": 255
+    },
+    "font-scale": {
+      "type": "float",
+      "name": "Text Size",
+      "default": 0.35,
+      "min": 0.15,
+      "max": 0.8
+    }
+  }
+}
