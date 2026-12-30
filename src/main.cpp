@@ -30,6 +30,8 @@ private:
     bool init() {
         if (!CCNode::init()) return false;
         m_label = CCLabelBMFont::create("", "chatFont.fnt");
+        if (!m_label) return false;
+        m_label->setID("chat-label"_spr);
         m_label->setAnchorPoint({0.f, 0.f});
         m_label->setAlignment(kCCTextAlignmentLeft);
         this->addChild(m_label);
@@ -37,6 +39,7 @@ private:
     }
 
     void refresh() {
+        if (!m_label) return;
         std::string all;
         for (auto const& l : m_lines) all += l + "\n";
         m_label->setString(all.c_str());
@@ -52,8 +55,11 @@ class $modify(ChatPlayLayer, PlayLayer) {
         auto apiKey = Mod::get()->getSettingValue<std::string>("youtube-api-key");
         auto videoId = Mod::get()->getSettingValue<std::string>("youtube-video-id");
         if (apiKey.empty() || videoId.empty()) return true;
+        if (!m_uiLayer) return true;
 
         auto overlay = ChatOverlay::create();
+        if (!overlay) return true;
+        overlay->setID("chat-overlay"_spr);
         overlay->setPosition({8.f, 8.f});
         overlay->setZOrder(1000);
         m_uiLayer->addChild(overlay);
@@ -61,6 +67,8 @@ class $modify(ChatPlayLayer, PlayLayer) {
         auto chat = YouTubeChat::create(apiKey, videoId, [overlay](std::string user, std::string text) {
             overlay->addMessage(user, text);
         });
+        if (!chat) return true;
+        chat->setID("youtube-chat"_spr);
         overlay->addChild(chat);
         return true;
     }
