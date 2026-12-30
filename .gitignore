@@ -1,0 +1,4 @@
+*.geode
+build/
+build-ios/
+.DS_Store
