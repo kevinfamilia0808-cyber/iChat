@@ -19,7 +19,7 @@
     "youtube-video-id": {
       "type": "string",
       "name": "Live Stream Video ID",
-      "description": "The part after /live/ or v= and before the ?si. in your stream link. Change it for every new stream.",
+      "description": "The part after /live/ or v= and before the ?si= in your stream link. Change it for every new stream.",
       "default": ""
     },
     "max-lines": {
