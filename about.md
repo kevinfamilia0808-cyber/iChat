@@ -36,3 +36,7 @@ You need to change the video ID for every new stream.
 - It checks for new messages about every 5 seconds or more.
 - The free YouTube quota is limited each day, so very long sessions can use it up. Chat stops until the quota resets.
 - Status messages like "Connected!" or an error code show in the chat box.
+
+
+
+wrote THIS with AI bc I’m too tired for perfect grammar fr
