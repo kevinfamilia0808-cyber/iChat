@@ -1,0 +1,15 @@
+name: Make The Mod
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: geode-sdk/build-geode-mod-docker@main
+        with:
+          target: ios
+          upload: true
