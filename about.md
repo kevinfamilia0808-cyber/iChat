@@ -8,7 +8,7 @@ Shows your **YouTube live chat** on screen while you play, so you can read your 
 
 You need your own free YouTube API key. No credit card is needed to make one.
 
-1. Go to console.cloud.google.com and create a project.
+1. Go to https://console.cloud.google.com/projectselector2/agent-platform/api-keys?supportedpurview=project and create a project.
 2. Open the YouTube Data API v3 page and tap **Enable**.
 3. Go to **Credentials**, then **Create credentials**, then **API key**.
 4. For application restrictions choose **None**. For API restrictions choose **Restrict key** and pick **YouTube Data API v3**.
