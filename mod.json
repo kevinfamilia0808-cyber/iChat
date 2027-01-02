@@ -9,6 +9,13 @@
   "developer": "Zrelie",
   "description": "Shows your YouTube live chat on screen while you play. iOS only.",
   "tags": ["online", "interface"],
+  "links": {
+    "source": "https://github.com/kevinfamilia0808-cyber/iChat"
+  },
+  "issues": {
+    "info": "Report bugs on the GitHub Issues page.",
+    "url": "https://github.com/kevinfamilia0808-cyber/iChat/issues"
+  },
   "settings": {
     "youtube-api-key": {
       "type": "string",
@@ -19,7 +26,7 @@
     "youtube-video-id": {
       "type": "string",
       "name": "Live Stream Video ID",
-      "description": "The part after /live/ or v= and before the ?si= in your stream link. Change it for every new stream.",
+      "description": "The part after /live/ or v= in your stream link. Change it for every new stream.",
       "default": ""
     },
     "max-lines": {
@@ -28,6 +35,14 @@
       "default": 6,
       "min": 1,
       "max": 15
+    },
+    "max-chars": {
+      "type": "int",
+      "name": "Characters Per Line",
+      "description": "Long messages wrap onto the next line after this many characters.",
+      "default": 40,
+      "min": 15,
+      "max": 100
     },
     "opacity": {
       "type": "int",
@@ -41,7 +56,7 @@
       "name": "Text Size",
       "default": 0.35,
       "min": 0.15,
-      "max": 0.8
+      "max": 1.5
     }
   }
 }
