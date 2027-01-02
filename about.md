@@ -15,14 +15,14 @@ You need your own free YouTube API key. Do this once, ideally on a computer, but
 5. Go to **APIs & Services**, then **Credentials**.
 6. Tap **Create credentials**, then **API key**. On a phone this button can be hidden behind the three-dot menu next to the page title. Ignore the "Configure consent screen" warning, it is not needed.
 7. For application restrictions choose **None**. For API restrictions choose **Restrict key** and pick **YouTube Data API v3**.
-8. Copy the key and type it into **YouTube API Key** in this mod's settings. It starts with `AIza`.
+8. Copy the key. It starts with `AIza`. Then in a level, pause, tap **Chat**, and tap **Paste Key**. You can also type it into **YouTube API Key** in this mod's settings.
 
 Do not share your key with anyone.
 
 ## Using it
 
 1. Start your YouTube live stream.
-2. Type your stream's video ID into **Live Stream Video ID**. It is the part after `/live/` or `v=` in the stream link, without anything after the `?`. It is case-sensitive.
+2. Copy your stream's link. In a level, pause, tap **Chat**, and tap **Paste ID**. It pulls the video ID out of the link for you. You can also type the ID into **Live Stream Video ID** in the settings, but it is case-sensitive.
 3. Enter a level. The chat box appears in the bottom-left corner.
 
 You need to change the video ID for every new stream.
@@ -34,9 +34,12 @@ You need to change the video ID for every new stream.
 3. Pinch with two fingers to make it bigger or smaller.
 4. Tap **Confirm** to keep the changes, or **Cancel** to leave things as they were.
 
+The same screen has **Paste Key** and **Paste ID** buttons that save whatever you last copied. Restart the level afterwards so the chat connects.
+
 ## Settings
 
-- **Max Lines**: how many chat lines are shown.
+- **Max Lines**: how many chat lines are shown. Wrapped lines count separately.
+- **Characters Per Line**: long messages wrap onto the next line with a hyphen after this many characters.
 - **Opacity**: how see-through the text is.
 - **Text Size**: how big the text is. Pinching in the pause menu changes this too.
 
